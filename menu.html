@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qitchen</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/css/bootstrap.min.css"
+      integrity="sha512-fw7f+TcMjTb7bpbLJZlP8g2Y4XcCyFZW8uy8HsRZsH/SwbMw0plKHFHr99DN3l04VsYNwvzicUX/6qurvIxbxw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Forum&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      main {
+        height: auto;
+      }
+      @media screen and (min-width: 1024px) {
+        .row {
+          margin-top: 24px;
+          margin-bottom: 24px;
+        }
+      }
+      @media screen and (max-width: 1024px) {
+        .banner-text h2 {
+          margin-top: 23rem !important;
+        }
+      }
+      .menu-full {
+        height: auto;
+      }
+      .menu-full p {
+        text-align: left !important;
+      }
+      @media screen and (min-width: 768px) and (max-width: 1600px) {
+        .menu-full {
+          margin-top: 0px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <ul class="nav-menu">
+        <li>
+          <div id="nav-toggle">
+            <div>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div id="gloval-nav">
+            <nav>
+              <ul>
+                <li><a href="/menu.html">MENU</a></li>
+                <li><a href="/reservation.html">RESERVATION</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/contact.html">CONTACT</a></li>
+                <li><a href="/blogs.html">BLOG</a></li>
+              </ul>
+            </nav>
+          </div>
+        </li>
+        <li>
+          <a href="./index.html"><img src="./images/Logo.png" alt="" /></a>
+        </li>
+        <li><a href="/menu.html">MENU</a></li>
+        <li><a href="/about.html">ABOUT</a></li>
+        <li>
+          <button><a href="/reservation.html">BOOK A TABLE</a></button>
+        </li>
+      </ul>
+    </header>
+    <main>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="menu-banner">
+              <div class="forum-regular banner-text">
+                <h2 class="forum-regular">MENU</h2>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-full">
+              <div class="menu">
+                <ul>
+                  <li>MAKI</li>
+                  <li>URAMAKI</li>
+                  <li>SPECIAL ROLLS</li>
+                </ul>
+              </div>
+              <div class="menu-header menu-header-first">
+                <img src="./images/left-arrow.png" alt="" />
+                <h3>MAKI</h3>
+                <img src="./images/right-arrow.png" alt="" />
+              </div>
+              <div class="food-list">
+                <div class="food">
+                  <img src="./images/spicy.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>SPICY TUNA MAKI</h4>
+                      <h4>5$</h4>
+                    </div>
+                    <p>
+                      A tantalizing blend of spicy tuna, cucumber, and avocado,
+                      harmoniously rolled in nori and seasoned rice.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/mango-taki.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>MANGO MAKI</h4>
+                      <h4>5$</h4>
+                    </div>
+                    <p>
+                      Tempura-fried shrimp, cucumber, and cream cheese embrace a
+                      center of fresh avocado, delivering a satisfying contrast
+                      of textures.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/salmon-maki.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>SALMON MAKI</h4>
+                      <h4>5$</h4>
+                    </div>
+                    <p>
+                      Shiitake mushrooms, avocado, and pickled daikon radish
+                      nestle within a roll of seasoned rice, coated with nutty
+                      sesame seeds.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/tuna-maki.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>TUNA MAKI</h4>
+                      <h4>5$</h4>
+                    </div>
+                    <p>
+                      A vibrant assortment of julienned carrots, bell peppers,
+                      and cucumber, tightly encased in a nori-wrapped rice roll.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="menu-header">
+                <img src="./images/left-arrow.png" alt="" />
+                <h3>URAMAKI</h3>
+                <img src="./images/right-arrow.png" alt="" />
+              </div>
+              <div class="food-list">
+                <div class="food">
+                  <img src="./images/volcano-delight.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Volcano Delight</h4>
+                      <h4>12$</h4>
+                    </div>
+                    <p>
+                      Creamy crab salad, avocado, and cucumber rolled inside,
+                      topped with spicy tuna and drizzled with fiery sriracha
+                      sauce.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/rainbow-fusion.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Rainbow Fusion</h4>
+                      <h4>12$</h4>
+                    </div>
+                    <p>
+                      A colorful blend of fresh tuna, salmon, yellowtail, and
+                      avocado, enveloping a core of cucumber and crab stick.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/dragon-elegance.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Dragon Elegance</h4>
+                      <h4>12$</h4>
+                    </div>
+                    <p>
+                      Grilled eel and avocado nestled within the roll, draped
+                      with slices of ripe avocado resembling dragon scales.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/sunset-serenity.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Sunset Serenity</h4>
+                      <h4>12$</h4>
+                    </div>
+                    <p>
+                      Tempura shrimp, cucumber, and spicy mayo embraced by a
+                      roll of soy paper, crowned with slices of creamy mango.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/mystic-garden.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Mystic Garden</h4>
+                      <h4>12$</h4>
+                    </div>
+                    <p>
+                      Shiitake mushrooms, asparagus, and cucumber intermingle
+                      with crispy tempura bits, blanketed by a layer of sesame
+                      seeds.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/ocean-breeze.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Ocean Breeze</h4>
+                      <h4>12$</h4>
+                    </div>
+                    <p>
+                      A medley of fresh shrimp, crab stick, and avocado, laced
+                      with a gentle touch of zesty yuzu-infused tobiko.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/tokyo-blossom.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Tokyo Blossom</h4>
+                      <h4>12$</h4>
+                    </div>
+                    <p>
+                      Delicate pink soy paper envelopes a blend of tuna, crab
+                      stick, and cucumber, embellished with edible flower
+                      petals.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="menu-header">
+                <img src="./images/left-arrow.png" alt="" />
+                <h3>SPECIAL ROLLS</h3>
+                <img src="./images/right-arrow.png" alt="" />
+              </div>
+              <div class="food-list">
+                <div class="food">
+                  <img src="./images/sunrise-bliss.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Sunrise Bliss</h4>
+                      <h4>16$</h4>
+                    </div>
+                    <p>
+                      A delicate combination of fresh salmon, cream cheese, and
+                      asparagus, rolled in orange-hued tobiko for a burst of
+                      sunrise-inspired flavors.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/mango-tango-fusion.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Mango Tango Fusion</h4>
+                      <h4>16$</h4>
+                    </div>
+                    <p>
+                      Tempura shrimp, cucumber, and avocado dance alongside
+                      sweet mango slices, drizzled with a tangy mango sauce.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/truffle-indulgence.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Truffle Indulgence</h4>
+                      <h4>16$</h4>
+                    </div>
+                    <p>
+                      Decadent slices of black truffle grace a roll of succulent
+                      wagyu beef, cucumber, and microgreens, culminating in an
+                      exquisite umami symphony.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/pacific-firecracker.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Pacific Firecracker</h4>
+                      <h4>16$</h4>
+                    </div>
+                    <p>
+                      Spicy crab salad, tempura shrimp, and jalapeño peppers
+                      combine in a fiery ensemble, accented with a chili-infused
+                      aioli.
+                    </p>
+                  </div>
+                </div>
+                <div class="food">
+                  <img src="./images/eternal-eel-enhancement.png" alt="" />
+                  <div class="food-info">
+                    <div class="d-flex justify-content-between">
+                      <h4>Eternal Eel Enchantment</h4>
+                      <h4>16$</h4>
+                    </div>
+                    <p>
+                      An enchanting blend of eel tempura, foie gras, and
+                      cucumber, elegantly layered with truffle oil and gold leaf
+                      for a touch of opulence.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="menu-footer d-flex justify-content-center align-items-center"
+            >
+              <span>By Gökhan Çavdar</span>
+              <img src="./images/seperator-icon.png" alt="" />
+              <span>Licensing</span>
+              <img src="./images/seperator-icon.png" alt="" />
+              <span>Styleguide</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/js/bootstrap.min.js"
+      integrity="sha512-zKeerWHHuP3ar7kX2WKBSENzb+GJytFSBL6HrR2nPSR1kOX1qjm+oHooQtbDpDBSITgyl7QXZApvDfDWvKjkUw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

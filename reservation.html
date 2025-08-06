@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qitchen</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/css/bootstrap.min.css"
+      integrity="sha512-fw7f+TcMjTb7bpbLJZlP8g2Y4XcCyFZW8uy8HsRZsH/SwbMw0plKHFHr99DN3l04VsYNwvzicUX/6qurvIxbxw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Forum&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      main {
+        height: auto;
+      }
+      .row {
+        margin-top: 24px;
+        margin-bottom: 24px;
+      }
+      @media screen and (max-width: 1024px) {
+        .banner-text h2 {
+          margin-top: 23rem !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <ul class="nav-menu">
+        <li>
+          <div id="nav-toggle">
+            <div>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div id="gloval-nav">
+            <nav>
+              <ul>
+                <li><a href="/menu.html">MENU</a></li>
+                <li><a href="/reservation.html">RESERVATION</a></li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li><a href="/contact.html">CONTACT</a></li>
+                <li><a href="/blogs.html">BLOG</a></li>
+              </ul>
+            </nav>
+          </div>
+        </li>
+        <li>
+          <a href="./index.html"><img src="./images/Logo.png" alt="" /></a>
+        </li>
+        <li><a href="/menu.html">MENU</a></li>
+        <li><a href="/about.html">ABOUT</a></li>
+        <li>
+          <button><a href="/reservation.html">BOOK A TABLE</a></button>
+        </li>
+      </ul>
+    </header>
+    <main>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="reservation-banner">
+              <div class="forum-regular banner-text">
+                <h2 class="forum-regular">BOOK A TABLE</h2>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-full">
+              <div class="menu-header menu-header-first">
+                <img src="./images/left-arrow.png" alt="" />
+                <h3>RESERVATION</h3>
+                <img src="./images/right-arrow.png" alt="" />
+              </div>
+              <p>
+                Secure your spot at Qitchen, where exceptional sushi and a
+                remarkable dining experience await.
+              </p>
+              <form action="">
+                <input placeholder="Name" type="text" />
+                <input placeholder="Phone Number" type="phone" />
+                <input placeholder="Email" type="email" />
+                <div class="d-flex bottom-inputs justify-content-between">
+                  <input placeholder="Guest" type="text" />
+                  <input placeholder="Date" type="text" />
+                  <input placeholder="Time" type="text" />
+                </div>
+                <button>RESERVE</button>
+              </form>
+            </div>
+            <div
+              class="menu-footer d-flex justify-content-center align-items-center"
+            >
+              <span>By Gökhan Çavdar</span>
+              <img src="./images/seperator-icon.png" alt="" />
+              <span>Licensing</span>
+              <img src="./images/seperator-icon.png" alt="" />
+              <span>Styleguide</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/js/bootstrap.min.js"
+      integrity="sha512-zKeerWHHuP3ar7kX2WKBSENzb+GJytFSBL6HrR2nPSR1kOX1qjm+oHooQtbDpDBSITgyl7QXZApvDfDWvKjkUw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
